@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "lucas-strategy-company-dev",
+    "prod": "lucas-strategy-company"
+  }
+}

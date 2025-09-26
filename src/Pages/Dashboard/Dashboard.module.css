@@ -1,0 +1,39 @@
+.card > div {
+  cursor: pointer;
+}
+.card > div:hover {
+  transition: all 0.3s;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.card .empList {
+  border-bottom: 5px solid #31bff3;
+}
+.card .leave {
+  cursor: default;
+  border-bottom: 5px solid #a484e9;
+}
+.card .leave .op {
+  width: fit-content;
+  font-size: 1.25rem;
+  font-weight: normal;
+  cursor: pointer;
+}
+.card .leave .op:hover {
+  font-weight: bold;
+}
+.card .leave .op:hover::before {
+  content: " > ";
+}
+.card .account {
+  border-bottom: 5px solid #79d45e;
+}
+
+.headText {
+  display: flex;
+  align-items: center;
+}
+.headText p {
+  margin-right: 1rem;
+}
+
+/*# sourceMappingURL=Dashboard.module.css.map */

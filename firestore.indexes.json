@@ -1,0 +1,37 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "Document",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "eid",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "leaveSendDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "Document",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "eid",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "leaveDateStart",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

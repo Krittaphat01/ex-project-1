@@ -1,0 +1,44 @@
+.card {
+  > div {
+    cursor: pointer;
+  }
+  > div:hover {
+    box-shadow: 0px 0px 5px 5px #0003;
+    transition: all 0.3s;
+  }
+  .empList {
+    border-bottom: 5px solid #31bff3;
+  }
+
+  .leave {
+    cursor: default;
+    border-bottom: 5px solid #a484e9;
+    .op {
+      //   border: 1px solid red;
+      width: fit-content;
+      font-size: 1.25rem;
+      font-weight: normal;
+      cursor: pointer;
+    }
+    .op:hover {
+      font-weight: bold;
+    }
+    .op:hover::before {
+      content: " > ";
+    }
+  }
+
+  .account {
+    border-bottom: 5px solid #79d45e;
+  }
+}
+
+.headText {
+  display: flex;
+  align-items: center;
+  p {
+    margin-right: 1rem;
+  }
+}
+
+// มีแก้ไขไฟล์ css

@@ -1,0 +1,26 @@
+.headT {
+  background: #1A1D1F;
+}
+
+.headT tr > th {
+  text-align: center;
+  color: #fff;
+}
+
+.mainTable {
+  scrollbar-gutter: stable;
+}
+
+.mainTable::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.mainTable::-webkit-scrollbar-thumb {
+  background-color: #1A1D1F;
+}
+
+.mainTable::-webkit-scrollbar-track {
+  background-color: #eee;
+}
+/*# sourceMappingURL=Report.module.css.map */
